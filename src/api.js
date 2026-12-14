@@ -1,6 +1,6 @@
 import axios from 'axios'
 
-// O proxy do Vite encaminha /api ao Express na mesma origem do navegador.
+// Vite em desenvolvimento e Vercel em produção encaminham /api ao Fastify.
 export const api = axios.create({ baseURL: '/api', timeout: 15000 })
 
 api.interceptors.response.use(
